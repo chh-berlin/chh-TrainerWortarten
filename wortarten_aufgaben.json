@@ -1,0 +1,592 @@
+{
+  "version": 1,
+  "title": "Wortarten-Klicktrainer – Aufgabensätze",
+  "description": "Erweiterbare Satzsammlung. Für jedes Wort im Satz muss in types die passende Wortart stehen. Satzzeichen werden automatisch erkannt und nicht in types eingetragen.",
+  "allowedTypes": [
+    "nomen",
+    "verb",
+    "adjektiv",
+    "artikel",
+    "pronomen"
+  ],
+  "typeLabels": {
+    "nomen": "Nomen",
+    "verb": "Verb",
+    "adjektiv": "Adjektiv",
+    "artikel": "Artikel",
+    "pronomen": "Pronomen"
+  },
+  "sentences": [
+    {
+      "id": "satz_001",
+      "text": "Der kleine Hund sieht die Katze.",
+      "types": [
+        "artikel",
+        "adjektiv",
+        "nomen",
+        "verb",
+        "artikel",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_002",
+      "text": "Meine Schwester liest ein spannendes Buch.",
+      "types": [
+        "pronomen",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_003",
+      "text": "Die Kinder malen bunte Bilder.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_004",
+      "text": "Er malt das rote Haus.",
+      "types": [
+        "pronomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_005",
+      "text": "Ein alter Mann kauft einen neuen Mantel.",
+      "types": [
+        "artikel",
+        "adjektiv",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_006",
+      "text": "Wir kaufen frische Äpfel.",
+      "types": [
+        "pronomen",
+        "verb",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_007",
+      "text": "Das Mädchen schreibt eine lange Geschichte.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_008",
+      "text": "Sie findet den neuen Schlüssel.",
+      "types": [
+        "pronomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_009",
+      "text": "Der Lehrer erklärt schwierige Wörter.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_010",
+      "text": "Ich sehe eine blaue Blume.",
+      "types": [
+        "pronomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_011",
+      "text": "Unsere Klasse besucht den schönen Park.",
+      "types": [
+        "pronomen",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_012",
+      "text": "Die Katze fängt eine graue Maus.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_013",
+      "text": "Sein Bruder trägt eine schwere Tasche.",
+      "types": [
+        "pronomen",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_014",
+      "text": "Ein Vogel baut ein kleines Nest.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_015",
+      "text": "Das schnelle Auto überholt den Bus.",
+      "types": [
+        "artikel",
+        "adjektiv",
+        "nomen",
+        "verb",
+        "artikel",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_016",
+      "text": "Du öffnest die grüne Tür.",
+      "types": [
+        "pronomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_017",
+      "text": "Der Junge isst einen süßen Kuchen.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_018",
+      "text": "Ihre Freundin sucht das verlorene Heft.",
+      "types": [
+        "pronomen",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_019",
+      "text": "Die Sonne wärmt den kalten Stein.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_020",
+      "text": "Wir hören laute Musik.",
+      "types": [
+        "pronomen",
+        "verb",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_021",
+      "text": "Der starke Wind bewegt die Blätter.",
+      "types": [
+        "artikel",
+        "adjektiv",
+        "nomen",
+        "verb",
+        "artikel",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_022",
+      "text": "Ich trinke kaltes Wasser.",
+      "types": [
+        "pronomen",
+        "verb",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_023",
+      "text": "Diese Aufgabe wirkt leicht.",
+      "types": [
+        "pronomen",
+        "nomen",
+        "verb",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "satz_024",
+      "text": "Ein freundlicher Schüler hilft ihr.",
+      "types": [
+        "artikel",
+        "adjektiv",
+        "nomen",
+        "verb",
+        "pronomen"
+      ]
+    },
+    {
+      "id": "satz_025",
+      "text": "Der Ball trifft den Tisch.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "artikel",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_026",
+      "text": "Sie sammelt bunte Steine.",
+      "types": [
+        "pronomen",
+        "verb",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_027",
+      "text": "Mein Vater kocht eine warme Suppe.",
+      "types": [
+        "pronomen",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_028",
+      "text": "Die schnelle Läuferin gewinnt das Rennen.",
+      "types": [
+        "artikel",
+        "adjektiv",
+        "nomen",
+        "verb",
+        "artikel",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_029",
+      "text": "Er legt sein Heft weg.",
+      "types": [
+        "pronomen",
+        "verb",
+        "pronomen",
+        "nomen",
+        "verb"
+      ]
+    },
+    {
+      "id": "satz_030",
+      "text": "Das Kind ruft seine Mutter.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "pronomen",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_031",
+      "text": "Unsere Hunde jagen den Ball.",
+      "types": [
+        "pronomen",
+        "nomen",
+        "verb",
+        "artikel",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_032",
+      "text": "Ein müder Schüler liest einen kurzen Text.",
+      "types": [
+        "artikel",
+        "adjektiv",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_033",
+      "text": "Die Mutter findet ihre Tasche.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "pronomen",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_034",
+      "text": "Wir malen ein großes Bild.",
+      "types": [
+        "pronomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_035",
+      "text": "Der kalte Regen füllt die Tonne.",
+      "types": [
+        "artikel",
+        "adjektiv",
+        "nomen",
+        "verb",
+        "artikel",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_036",
+      "text": "Sie fragt den netten Verkäufer.",
+      "types": [
+        "pronomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_037",
+      "text": "Unser Team gewinnt das wichtige Spiel.",
+      "types": [
+        "pronomen",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_038",
+      "text": "Die Lampe beleuchtet den dunklen Raum.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_039",
+      "text": "Ein kleiner Fehler stört ihn.",
+      "types": [
+        "artikel",
+        "adjektiv",
+        "nomen",
+        "verb",
+        "pronomen"
+      ]
+    },
+    {
+      "id": "satz_040",
+      "text": "Ihr Hund sucht einen alten Knochen.",
+      "types": [
+        "pronomen",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_041",
+      "text": "Das Fenster bleibt offen.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "adjektiv"
+      ]
+    },
+    {
+      "id": "satz_042",
+      "text": "Der neue Bus bringt die Klasse.",
+      "types": [
+        "artikel",
+        "adjektiv",
+        "nomen",
+        "verb",
+        "artikel",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_043",
+      "text": "Ich nehme diese schwere Kiste.",
+      "types": [
+        "pronomen",
+        "verb",
+        "pronomen",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_044",
+      "text": "Eine Katze jagt die kleine Maus.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_045",
+      "text": "Seine Schuhe brauchen neue Schnürsenkel.",
+      "types": [
+        "pronomen",
+        "nomen",
+        "verb",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_046",
+      "text": "Die Kinder bauen eine hohe Mauer.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_047",
+      "text": "Du liest den kurzen Text.",
+      "types": [
+        "pronomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_048",
+      "text": "Der alte Baum trägt grüne Blätter.",
+      "types": [
+        "artikel",
+        "adjektiv",
+        "nomen",
+        "verb",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_049",
+      "text": "Wir sehen ihre neue Jacke.",
+      "types": [
+        "pronomen",
+        "verb",
+        "pronomen",
+        "adjektiv",
+        "nomen"
+      ]
+    },
+    {
+      "id": "satz_050",
+      "text": "Ein Mädchen hört ein leises Lied.",
+      "types": [
+        "artikel",
+        "nomen",
+        "verb",
+        "artikel",
+        "adjektiv",
+        "nomen"
+      ]
+    }
+  ]
+}
